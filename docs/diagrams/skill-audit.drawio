@@ -1,0 +1,234 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="cli-anything" agent="cli-anything-drawio/1.0.0" version="24.0.0">
+  <diagram id="diagram_audit" name="Page-1">
+    <mxGraphModel dx="2400" dy="1500" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2400" pageHeight="1500" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- ═══════════ TITLE ═══════════ -->
+        <mxCell id="title" value="&lt;b style=&quot;font-size:22px&quot;&gt;orc:audit — Orchestrated Parallel Security Audit&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="600" y="15" width="900" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════ ORCHESTRATOR ENTRY ═══════════ -->
+        <mxCell id="entry" value="&lt;b&gt;/orc:audit&lt;/b&gt;&lt;br&gt;Orchestrated parallel security audit&lt;br&gt;&lt;i style=&quot;color:#888;font-size:11px&quot;&gt;20 skills across 5 sequential waves&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="830" y="70" width="440" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Excluded note -->
+        <mxCell id="excluded_note" value="&lt;i style=&quot;font-size:10px&quot;&gt;sc-auditor-security excluded&lt;br&gt;(interactive — run separately)&lt;/i&gt;" style="shape=note;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;size=12;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1340" y="75" width="220" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════ SETUP ═══════════ -->
+        <mxCell id="setup" value="&lt;b&gt;Setup&lt;/b&gt;&lt;br&gt;Validate .sol files + mkdir .audit-work&lt;br&gt;&lt;i style=&quot;color:#888;font-size:11px&quot;&gt;TeamCreate(&apos;audit&apos;) + TaskCreate x20&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="830" y="168" width="440" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════ WAVE 1: RECON (GREEN) ═══════════ -->
+        <mxCell id="w1_box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f7f0;strokeColor=#82b366;dashed=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="80" y="275" width="2000" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="w1_label" value="&lt;b style=&quot;font-size:14px;color:#82b366&quot;&gt;WAVE 1: Recon&lt;/b&gt;  &lt;i style=&quot;color:#888;font-size:11px&quot;&gt;(3 teammates in parallel)&lt;/i&gt;" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="278" width="400" height="25" as="geometry" />
+        </mxCell>
+
+        <mxCell id="w1_s1" value="&lt;b&gt;entry-point-analyzer&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;color:#555;font-size:11px&quot;&gt;Maps state-changing entry points&lt;br&gt;by access level&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="470" y="313" width="380" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="w1_s2" value="&lt;b&gt;audit-prep-assistant&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;color:#555;font-size:11px&quot;&gt;Pre-audit codebase preparation&lt;br&gt;and documentation&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="890" y="313" width="380" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="w1_s3" value="&lt;b&gt;audit-context-building&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;color:#555;font-size:11px&quot;&gt;Ultra-granular line-by-line&lt;br&gt;code context&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="1310" y="313" width="380" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════ WAVE 2: DOMAIN SCANS A (AMBER) ═══════════ -->
+        <mxCell id="w2_box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fffdf0;strokeColor=#d6b656;dashed=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="80" y="470" width="2000" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="w2_label" value="&lt;b style=&quot;font-size:14px;color:#d6b656&quot;&gt;WAVE 2: Domain Scans A&lt;/b&gt;  &lt;i style=&quot;color:#888;font-size:11px&quot;&gt;(5 teammates in parallel)&lt;/i&gt;" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="473" width="420" height="25" as="geometry" />
+        </mxCell>
+
+        <mxCell id="w2_s1" value="&lt;b&gt;audit-lending&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;color:#555;font-size:11px&quot;&gt;Lending/borrowing protocol&lt;br&gt;vulnerabilities&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="135" y="508" width="350" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="w2_s2" value="&lt;b&gt;audit-reentrancy&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;color:#555;font-size:11px&quot;&gt;Reentrancy attack&lt;br&gt;vectors&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="520" y="508" width="350" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="w2_s3" value="&lt;b&gt;audit-math-precision&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;color:#555;font-size:11px&quot;&gt;Arithmetic precision and&lt;br&gt;rounding errors&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="905" y="508" width="350" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="w2_s4" value="&lt;b&gt;audit-oracle&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;color:#555;font-size:11px&quot;&gt;Oracle integration&lt;br&gt;vulnerabilities&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="1290" y="508" width="350" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="w2_s5" value="&lt;b&gt;audit-signature&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;color:#555;font-size:11px&quot;&gt;Signature replay and&lt;br&gt;malleability&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="1675" y="508" width="350" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════ WAVE 3: DOMAIN SCANS B (AMBER) ═══════════ -->
+        <mxCell id="w3_box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fffdf0;strokeColor=#d6b656;dashed=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="80" y="665" width="2000" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="w3_label" value="&lt;b style=&quot;font-size:14px;color:#d6b656&quot;&gt;WAVE 3: Domain Scans B&lt;/b&gt;  &lt;i style=&quot;color:#888;font-size:11px&quot;&gt;(5 teammates in parallel)&lt;/i&gt;" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="668" width="420" height="25" as="geometry" />
+        </mxCell>
+
+        <mxCell id="w3_s1" value="&lt;b&gt;audit-staking&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;color:#555;font-size:11px&quot;&gt;Staking/reward protocol&lt;br&gt;vulnerabilities&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="135" y="703" width="350" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="w3_s2" value="&lt;b&gt;audit-state-validation&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;color:#555;font-size:11px&quot;&gt;State validation and&lt;br&gt;access control&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="520" y="703" width="350" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="w3_s3" value="&lt;b&gt;audit-slippage&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;color:#555;font-size:11px&quot;&gt;DEX slippage and&lt;br&gt;sandwich attacks&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="905" y="703" width="350" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="w3_s4" value="&lt;b&gt;audit-liquidation&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;color:#555;font-size:11px&quot;&gt;Liquidation incentive&lt;br&gt;structure&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="1290" y="703" width="350" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="w3_s5" value="&lt;b&gt;audit-auction&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;color:#555;font-size:11px&quot;&gt;Auction mechanism&lt;br&gt;manipulation&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="1675" y="703" width="350" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════ WAVE 4: DOMAIN SCANS C (AMBER) ═══════════ -->
+        <mxCell id="w4_box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fffdf0;strokeColor=#d6b656;dashed=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="80" y="860" width="2000" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="w4_label" value="&lt;b style=&quot;font-size:14px;color:#d6b656&quot;&gt;WAVE 4: Domain Scans C&lt;/b&gt;  &lt;i style=&quot;color:#888;font-size:11px&quot;&gt;(5 teammates in parallel)&lt;/i&gt;" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="863" width="420" height="25" as="geometry" />
+        </mxCell>
+
+        <mxCell id="w4_s1" value="&lt;b&gt;audit-liquidation-dos&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;color:#555;font-size:11px&quot;&gt;Liquidation denial&lt;br&gt;of service&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="135" y="898" width="350" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="w4_s2" value="&lt;b&gt;audit-liquidation-calculation&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;color:#555;font-size:11px&quot;&gt;Liquidation calculation&lt;br&gt;errors&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="520" y="898" width="350" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="w4_s3" value="&lt;b&gt;audit-unfair-liquidation&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;color:#555;font-size:11px&quot;&gt;Unfair liquidation&lt;br&gt;timing&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="905" y="898" width="350" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="w4_s4" value="&lt;b&gt;audit-clm&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;color:#555;font-size:11px&quot;&gt;Concentrated liquidity&lt;br&gt;manager issues&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="1290" y="898" width="350" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="w4_s5" value="&lt;b&gt;pashov-solidity-auditor&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;color:#555;font-size:11px&quot;&gt;Parallel vector-scan&lt;br&gt;security audit&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="1675" y="898" width="350" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════ WAVE 5: DEEP ANALYSIS (PURPLE) ═══════════ -->
+        <mxCell id="w5_box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f0fa;strokeColor=#9673a6;dashed=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="80" y="1055" width="2000" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="w5_label" value="&lt;b style=&quot;font-size:14px;color:#9673a6&quot;&gt;WAVE 5: Deep Analysis&lt;/b&gt;  &lt;i style=&quot;color:#888;font-size:11px&quot;&gt;(2 teammates in parallel)&lt;/i&gt;" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="1058" width="400" height="25" as="geometry" />
+        </mxCell>
+
+        <mxCell id="w5_s1" value="&lt;b&gt;token-integration-analyzer&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;color:#555;font-size:11px&quot;&gt;Token conformity and&lt;br&gt;weird ERC20 patterns&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="640" y="1093" width="400" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="w5_s2" value="&lt;b&gt;guidelines-advisor&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;color:#555;font-size:11px&quot;&gt;Trail of Bits best practices&lt;br&gt;assessment&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="1093" width="400" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════ REPORT SYNTHESIS ═══════════ -->
+        <mxCell id="report" value="&lt;b&gt;Report Synthesis&lt;/b&gt;&lt;br&gt;Read .audit-work/*/FINDINGS.md&lt;br&gt;&lt;i style=&quot;color:#555;font-size:11px&quot;&gt;Deduplicate findings + normalize severity&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="780" y="1255" width="540" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════ OUTPUT ═══════════ -->
+        <mxCell id="complete" value="&lt;b&gt;.audit-work/REPORT.md&lt;/b&gt;&lt;br&gt;Executive Summary | Findings by Severity | Coverage Matrix" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="810" y="1370" width="480" height="55" as="geometry" />
+        </mxCell>
+
+        <!-- Shutdown annotation -->
+        <mxCell id="shutdown_label" value="&lt;i style=&quot;font-size:10px;color:#888&quot;&gt;TeamDelete(&apos;audit&apos;) + shutdown&lt;/i&gt;" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="1310" y="1385" width="240" height="25" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════ LEGEND ═══════════ -->
+        <mxCell id="legend_title" value="&lt;b style=&quot;font-size:12px;color:#666&quot;&gt;LEGEND&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="110" y="1440" width="80" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_blue" value="Orchestrator" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="200" y="1440" width="110" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_green" value="Recon (W1)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="325" y="1440" width="110" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_amber" value="Domain Scans (W2-4)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="450" y="1440" width="150" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_purple" value="Deep Analysis (W5)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="615" y="1440" width="140" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_red" value="Report Output" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="770" y="1440" width="110" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_dashed_box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#999999;dashed=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="905" y="1440" width="30" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_dashed_text" value="&lt;i style=&quot;font-size:10px&quot;&gt;= Parallel group&lt;/i&gt;" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="940" y="1440" width="120" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_arrow" value="" style="endArrow=classic;html=1;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1080" y="1453" as="sourcePoint" />
+            <mxPoint x="1120" y="1453" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="leg_arrow_text" value="&lt;i style=&quot;font-size:10px&quot;&gt;= Sequential flow&lt;/i&gt;" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="1125" y="1440" width="130" height="25" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════ EDGES ═══════════ -->
+
+        <!-- Entry → Excluded note (dashed, no arrow) -->
+        <mxCell id="e_excluded" value="" style="edgeStyle=none;dashed=1;strokeColor=#999999;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;" edge="1" parent="1" source="entry" target="excluded_note">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Entry → Setup -->
+        <mxCell id="e_entry_setup" value="" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;" edge="1" parent="1" source="entry" target="setup">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Setup → Wave 1 -->
+        <mxCell id="e_setup_w1" value="" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;" edge="1" parent="1" source="setup" target="w1_box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Wave 1 → Wave 2 -->
+        <mxCell id="e_w1_w2" value="TaskList: wait for all 3" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;fontSize=10;fontColor=#888888;" edge="1" parent="1" source="w1_box" target="w2_box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Wave 2 → Wave 3 -->
+        <mxCell id="e_w2_w3" value="TaskList: wait for all 5" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;fontSize=10;fontColor=#888888;" edge="1" parent="1" source="w2_box" target="w3_box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Wave 3 → Wave 4 -->
+        <mxCell id="e_w3_w4" value="TaskList: wait for all 5" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;fontSize=10;fontColor=#888888;" edge="1" parent="1" source="w3_box" target="w4_box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Wave 4 → Wave 5 -->
+        <mxCell id="e_w4_w5" value="TaskList: wait for all 5" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;fontSize=10;fontColor=#888888;" edge="1" parent="1" source="w4_box" target="w5_box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Wave 5 → Report -->
+        <mxCell id="e_w5_report" value="TaskList: wait for all 2" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;fontSize=10;fontColor=#888888;" edge="1" parent="1" source="w5_box" target="report">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Report → Complete -->
+        <mxCell id="e_report_complete" value="" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;" edge="1" parent="1" source="report" target="complete">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

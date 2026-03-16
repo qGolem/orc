@@ -1,0 +1,523 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="cli-anything" agent="cli-anything-drawio/1.0.0" version="24.0.0">
+  <diagram id="diagram_install" name="Page-1">
+    <mxGraphModel dx="1500" dy="3500" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="3500" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- ============ TITLE ============ -->
+        <mxCell id="title" value="&lt;b style=&quot;font-size:22px&quot;&gt;/orc:install -- Setup Wizard&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="15" width="600" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- ============ STEP 1: Welcome & Verify ============ -->
+        <mxCell id="step1" value="&lt;b&gt;Step 1: Welcome &amp; Verify&lt;/b&gt;&lt;br&gt;claude --version" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="420" y="70" width="360" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="d_installed" value="claude&lt;br&gt;found?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="530" y="155" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="err_notfound" value="&lt;b&gt;Not Found&lt;/b&gt;&lt;br&gt;Install Claude Code first" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="810" y="165" width="230" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="d_version" value="version&lt;br&gt;&gt;= 1.0.33?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="530" y="270" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="warn_version" value="Warn: some features&lt;br&gt;may not work" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="810" y="280" width="220" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- ============ STEP 2: Check Plugin Status ============ -->
+        <mxCell id="step2" value="&lt;b&gt;Step 2: Check Plugin Status&lt;/b&gt;&lt;br&gt;ls skills/install/SKILL.md" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="400" y="390" width="400" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="d_plugin" value="IS_PLUGIN&lt;br&gt;_REPO?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="530" y="475" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="note_pluginyes" value="Load with&lt;br&gt;--plugin-dir /path" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="810" y="485" width="200" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="note_pluginno" value="Plugin installed&lt;br&gt;correctly" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="200" y="485" width="200" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- ============ STEP 3: Script Permissions ============ -->
+        <mxCell id="step3" value="&lt;b&gt;Step 3: Script Permissions&lt;/b&gt;&lt;br&gt;find *.sh + check hooks" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="420" y="595" width="360" height="55" as="geometry" />
+        </mxCell>
+
+        <!-- Left column: shell scripts -->
+        <mxCell id="s3_scripts" value="&lt;b&gt;Shell Scripts&lt;/b&gt;&lt;br&gt;half-clone-conversation.sh&lt;br&gt;+ any discovered .sh files" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="120" y="685" width="340" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_ask_chmod" value="&lt;b&gt;AskUserQuestion&lt;/b&gt;&lt;br&gt;Grant / Skip (per script)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="170" y="780" width="260" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_chmod" value="chmod +x" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="170" y="855" width="120" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_skip_chmod" value="Skip" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="310" y="855" width="100" height="35" as="geometry" />
+        </mxCell>
+
+        <!-- Right column: hooks/bun -->
+        <mxCell id="s3_hooks" value="&lt;b&gt;Hook: .claude/hooks/index.ts&lt;/b&gt;&lt;br&gt;Stop hook (TypeScript/bun)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="730" y="685" width="340" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_ask_bun" value="&lt;b&gt;AskUserQuestion&lt;/b&gt;&lt;br&gt;Install bun / Already have / Skip" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="750" y="780" width="300" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_bun_install" value="npm install -g bun" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="750" y="855" width="160" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_bun_verify" value="which bun (verify)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="930" y="855" width="150" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_warn_hook" value="Warn: hook blocks&lt;br&gt;ALL responses" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="810" y="915" width="200" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- ============ STEP 4: Optional Dependencies ============ -->
+        <mxCell id="step4" value="&lt;b&gt;Step 4: Optional Dependencies&lt;/b&gt;&lt;br&gt;External tools (not required)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="420" y="990" width="360" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s4_ask" value="&lt;b&gt;AskUserQuestion (multiSelect)&lt;/b&gt;&lt;br&gt;&quot;Set up optional external tools?&quot;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="350" y="1075" width="500" height="55" as="geometry" />
+        </mxCell>
+
+        <!-- Option tiles (amber) -->
+        <mxCell id="opt_drawio" value="&lt;b&gt;draw.io diagrams&lt;/b&gt;&lt;br&gt;cli-anything-drawio&lt;br&gt;+ desktop app" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="50" y="1165" width="230" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="opt_exa" value="&lt;b&gt;Exa search&lt;/b&gt;&lt;br&gt;MCP + API key" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="295" y="1165" width="170" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="opt_ref" value="&lt;b&gt;Ref docs&lt;/b&gt;&lt;br&gt;MCP (free)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="490" y="1165" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="opt_browser" value="&lt;b&gt;agent-browser&lt;/b&gt;&lt;br&gt;npm install -g" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="665" y="1165" width="180" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="opt_audit" value="&lt;b&gt;Diagram audit&lt;/b&gt;&lt;br&gt;Python 3.9+ (stdlib)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="870" y="1165" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="opt_skip4" value="Skip all" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="1095" y="1175" width="100" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s4_status" value="&lt;b&gt;AskUserQuestion&lt;/b&gt;&lt;br&gt;All set / Need help / Later" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="400" y="1260" width="400" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- ============ STEP 4b: Skill Dependencies (PROMINENT) ============ -->
+        <mxCell id="s4b_container" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f7e6;strokeColor=#82b366;dashed=0;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="120" y="1350" width="1260" height="620" as="geometry" />
+        </mxCell>
+        <mxCell id="s4b_label" value="&lt;b style=&quot;font-size:16px;color:#333&quot;&gt;Step 4b: Skill Dependencies (NEW)&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="140" y="1355" width="360" height="30" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s4b_ask" value="&lt;b&gt;AskUserQuestion (multiSelect)&lt;/b&gt;&lt;br&gt;&quot;Install skill dependencies for orchestrator skills?&quot;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="350" y="1400" width="500" height="55" as="geometry" />
+        </mxCell>
+
+        <!-- Rust pack option -->
+        <mxCell id="pack_rust" value="&lt;b&gt;Rust pack for /orc:arch&lt;/b&gt;&lt;br&gt;5 skills + 1 agent (492K)&lt;br&gt;&lt;i style=&quot;color:#666;font-size:11px&quot;&gt;rust-architect, rust-skills (179 rules),&lt;br&gt;cargo-fuzz, property-based-testing,&lt;br&gt;zeroize-audit + rust-expert agent&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="175" y="1490" width="340" height="95" as="geometry" />
+        </mxCell>
+        <!-- Audit pack option -->
+        <mxCell id="pack_audit" value="&lt;b&gt;Security audit pack for /orc:audit&lt;/b&gt;&lt;br&gt;20 Solidity audit skills (256K)&lt;br&gt;&lt;i style=&quot;color:#666;font-size:11px&quot;&gt;lending, reentrancy, oracle, slippage,&lt;br&gt;liquidation, staking, signatures, etc.&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="690" y="1490" width="340" height="95" as="geometry" />
+        </mxCell>
+        <!-- Skip -->
+        <mxCell id="pack_skip" value="Skip" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="1520" width="100" height="35" as="geometry" />
+        </mxCell>
+
+        <!-- Where to install? -->
+        <mxCell id="d_where" value="Where to&lt;br&gt;install?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="530" y="1620" width="140" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="target_global" value="&lt;b&gt;Global (~/.claude/)&lt;/b&gt;&lt;br&gt;All projects" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="260" y="1635" width="200" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="target_project" value="&lt;b&gt;Project (.claude/)&lt;/b&gt;&lt;br&gt;This project only" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="730" y="1635" width="220" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Collision detection -->
+        <mxCell id="d_collision" value="Already&lt;br&gt;installed?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="530" y="1740" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ask_overwrite" value="&lt;b&gt;AskUserQuestion&lt;/b&gt;&lt;br&gt;Overwrite / Skip" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="780" y="1750" width="220" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Extract from zip -->
+        <mxCell id="extract" value="&lt;b&gt;Extract from zip&lt;/b&gt;&lt;br&gt;unzip -o to $TARGET" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="455" y="1855" width="290" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Zip file references -->
+        <mxCell id="zip_arch" value="&lt;b&gt;arch-deps.zip&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;font-size:11px&quot;&gt;skills/ + agents/&lt;/i&gt;" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=0.15;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="240" y="1845" width="160" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="zip_audit" value="&lt;b&gt;audit-deps.zip&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;font-size:11px&quot;&gt;skills/&lt;/i&gt;" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=0.15;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="800" y="1845" width="160" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s4b_done" value="&lt;b&gt;Installed&lt;/b&gt;&lt;br&gt;/orc:arch and /orc:audit ready" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="430" y="1930" width="340" height="45" as="geometry" />
+        </mxCell>
+
+        <!-- ============ STEP 5: Tutorial ============ -->
+        <mxCell id="step5" value="&lt;b&gt;Step 5: Tutorial&lt;/b&gt;&lt;br&gt;Guided tour of /orc:* commands" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="420" y="2020" width="360" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s5_ask" value="&lt;b&gt;AskUserQuestion&lt;/b&gt;&lt;br&gt;&quot;Want a guided tour?&quot;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="400" y="2105" width="400" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="tut_quick" value="&lt;b&gt;Quick overview&lt;/b&gt;&lt;br&gt;One-page command ref" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="190" y="2195" width="220" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="tut_interactive" value="&lt;b&gt;Interactive walkthrough&lt;/b&gt;&lt;br&gt;Step-by-step tour" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="445" y="2195" width="310" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="tut_skip" value="&lt;b&gt;Skip&lt;/b&gt;&lt;br&gt;&quot;I'll explore on my own&quot;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="790" y="2195" width="200" height="55" as="geometry" />
+        </mxCell>
+
+        <!-- ============ STEP 6: Generate CLAUDE.md ============ -->
+        <mxCell id="step6" value="&lt;b&gt;Step 6: Generate CLAUDE.md&lt;/b&gt;&lt;br&gt;Detect project type (Rust / Solidity / TypeScript)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="370" y="2300" width="460" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s6_ask" value="&lt;b&gt;AskUserQuestion&lt;/b&gt;&lt;br&gt;&quot;Generate a project CLAUDE.md?&quot;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="400" y="2385" width="400" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="d_existing_claude" value="Existing&lt;br&gt;CLAUDE.md?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="530" y="2465" width="140" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- Templates sidebar -->
+        <mxCell id="templates" value="&lt;b style=&quot;font-size:11px&quot;&gt;Templates:&lt;/b&gt;&lt;br&gt;CLAUDE-rust.md&lt;br&gt;CLAUDE-solidity.md&lt;br&gt;CLAUDE-typescript.md" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=0.15;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="140" y="2385" width="210" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- Yes → AskUserQuestion for existing file handling -->
+        <mxCell id="s6_ask_existing" value="&lt;b&gt;AskUserQuestion&lt;/b&gt;&lt;br&gt;Merge / Replace / Skip" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="350" y="2585" width="300" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s6_merge" value="&lt;b&gt;Merge&lt;/b&gt;&lt;br&gt;Add orc sections" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="190" y="2670" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="s6_replace" value="&lt;b&gt;Replace&lt;/b&gt;&lt;br&gt;Use template" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="410" y="2670" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="s6_skip" value="&lt;b&gt;Skip&lt;/b&gt;&lt;br&gt;Keep existing" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="630" y="2670" width="180" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s6_copy" value="Copy / merge template to CLAUDE.md" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="370" y="2760" width="360" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- ============ STEP 7: Done ============ -->
+        <mxCell id="step7" value="&lt;b&gt;Step 7: Done&lt;/b&gt;&lt;br&gt;Setup complete. Run any /orc:* command." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="420" y="2850" width="360" height="55" as="geometry" />
+        </mxCell>
+
+        <!-- ============ LEGEND ============ -->
+        <mxCell id="legend_label" value="&lt;b style=&quot;font-size:12px;color:#666&quot;&gt;LEGEND&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="1130" y="2810" width="90" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_blue" value="Main step" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="2840" width="100" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_green" value="Decision / User gate" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1195" y="2840" width="140" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_amber" value="Optional item" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="2875" width="100" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_red" value="Error / Warning" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1195" y="2875" width="110" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_purple" value="Info note" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="2910" width="100" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_gray" value="Skip / Neutral" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1195" y="2910" width="110" height="25" as="geometry" />
+        </mxCell>
+
+        <!-- ============ EDGES ============ -->
+
+        <!-- Step 1 flow -->
+        <mxCell id="e_s1_d1" value="" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="step1" target="d_installed">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_d1_no" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="d_installed" target="err_notfound">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_d1_yes" value="Yes" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="d_installed" target="d_version">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_d2_no" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="d_version" target="warn_version">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_d2_yes" value="Yes" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="d_version" target="step2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Warn continues to Step 2 (non-fatal) -->
+        <mxCell id="e_warn_s2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;dashed=1;strokeColor=#999999;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="warn_version" target="step2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Step 2 flow -->
+        <mxCell id="e_s2_d3" value="" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="step2" target="d_plugin">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_d3_yes" value="Yes" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="d_plugin" target="note_pluginyes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_d3_no" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="d_plugin" target="note_pluginno">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Both plugin branches continue to Step 3 -->
+        <mxCell id="e_pluginyes_s3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="note_pluginyes" target="step3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_pluginno_s3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="note_pluginno" target="step3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Step 3 flow -->
+        <mxCell id="e_s3_scripts" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="step3" target="s3_scripts">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s3_hooks" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="step3" target="s3_hooks">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_scripts_ask" value="" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="s3_scripts" target="s3_ask_chmod">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ask_chmod" value="Grant" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="s3_ask_chmod" target="s3_chmod">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ask_skipchmod" value="Skip" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="s3_ask_chmod" target="s3_skip_chmod">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_hooks_ask" value="" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="s3_hooks" target="s3_ask_bun">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_askbun_install" value="Install" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="s3_ask_bun" target="s3_bun_install">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_askbun_verify" value="Already have" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="s3_ask_bun" target="s3_bun_verify">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_bun_warn" value="" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="s3_bun_install" target="s3_warn_hook">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_verify_warn" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="s3_bun_verify" target="s3_warn_hook">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Step 3 branches converge to Step 4 -->
+        <mxCell id="e_chmod_s4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.2;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="s3_chmod" target="step4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_skipchmod_s4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.4;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="s3_skip_chmod" target="step4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_hookwarn_s4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.8;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="s3_warn_hook" target="step4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Step 4 flow -->
+        <mxCell id="e_s4_ask" value="" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="step4" target="s4_ask">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Fan out to options -->
+        <mxCell id="e_ask_drawio" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="s4_ask" target="opt_drawio">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ask_exa" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="s4_ask" target="opt_exa">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ask_ref" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="s4_ask" target="opt_ref">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ask_browser" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="s4_ask" target="opt_browser">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ask_audit" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="s4_ask" target="opt_audit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ask_skip4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="s4_ask" target="opt_skip4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s4_status" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="opt_ref" target="s4_status">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Step 4 status → Step 4b -->
+        <mxCell id="e_s4status_s4b" value="" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="s4_status" target="s4b_ask">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Step 4b internal flow -->
+        <mxCell id="e_s4b_rust" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="s4b_ask" target="pack_rust">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s4b_audit" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="s4b_ask" target="pack_audit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s4b_skip" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="s4b_ask" target="pack_skip">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Packs → Where to install -->
+        <mxCell id="e_rust_where" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="pack_rust" target="d_where">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_audit_where" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="pack_audit" target="d_where">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Where to install branches -->
+        <mxCell id="e_where_global" value="Global" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="d_where" target="target_global">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_where_project" value="Project" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="d_where" target="target_project">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Where → collision check -->
+        <mxCell id="e_where_collision" value="" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="d_where" target="d_collision">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Collision branches -->
+        <mxCell id="e_collision_yes" value="Yes" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="d_collision" target="ask_overwrite">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_collision_no" value="No" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="d_collision" target="extract">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Overwrite → extract -->
+        <mxCell id="e_overwrite_extract" value="Overwrite" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="ask_overwrite" target="extract">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Zip references → extract -->
+        <mxCell id="e_zip_arch" value="" style="edgeStyle=none;dashed=1;strokeColor=#d6b656;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=open;" edge="1" parent="1" source="zip_arch" target="extract">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_zip_audit" value="" style="edgeStyle=none;dashed=1;strokeColor=#d6b656;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;endArrow=open;" edge="1" parent="1" source="zip_audit" target="extract">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Extract → done -->
+        <mxCell id="e_extract_done" value="" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="extract" target="s4b_done">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Step 4b → Step 5 -->
+        <mxCell id="e_s4b_s5" value="" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="s4b_done" target="step5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Step 5 flow -->
+        <mxCell id="e_s5_ask" value="" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="step5" target="s5_ask">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s5_quick" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="s5_ask" target="tut_quick">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s5_interactive" value="" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="s5_ask" target="tut_interactive">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s5_skip" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="s5_ask" target="tut_skip">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Tutorial options converge to Step 6 -->
+        <mxCell id="e_quick_s6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.2;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="tut_quick" target="step6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_inter_s6" value="" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="tut_interactive" target="step6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_tutskip_s6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.8;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="tut_skip" target="step6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Step 6 flow -->
+        <mxCell id="e_s6_ask" value="" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="step6" target="s6_ask">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s6ask_d" value="Generate" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="s6_ask" target="d_existing_claude">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Template reference -->
+        <mxCell id="e_template_s6" value="" style="edgeStyle=none;dashed=1;strokeColor=#999999;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;" edge="1" parent="1" source="templates" target="s6_ask">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Existing CLAUDE.md? Yes → AskUserQuestion -->
+        <mxCell id="e_existing_yes" value="Yes" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="d_existing_claude" target="s6_ask_existing">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Existing CLAUDE.md? No → straight to copy (route right to avoid overlap) -->
+        <mxCell id="e_existing_no" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="d_existing_claude" target="s6_copy">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="820" y="2505" />
+              <mxPoint x="820" y="2780" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- AskUserQuestion fans out to Merge / Replace / Skip -->
+        <mxCell id="e_askex_merge" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="s6_ask_existing" target="s6_merge">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_askex_replace" value="" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="s6_ask_existing" target="s6_replace">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_askex_skip" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="s6_ask_existing" target="s6_skip">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Merge/Replace → copy -->
+        <mxCell id="e_merge_copy" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.2;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="s6_merge" target="s6_copy">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_replace_copy" value="" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="s6_replace" target="s6_copy">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Copy + Skip → Step 7 -->
+        <mxCell id="e_copy_s7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="s6_copy" target="step7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s6skip_s7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.85;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="s6_skip" target="step7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

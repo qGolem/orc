@@ -1,0 +1,99 @@
+# ADR6.004: Code Reviewer Multi-Language Support
+
+## Status
+Proposed
+
+## Context
+The `code-reviewer` agent (224 lines) has React/Next.js and Node.js pattern sections but nothing for Rust or Solidity. We need to add language-specific review patterns for both without exceeding 40% line growth (~314 lines max). The agent already uses a per-language-section structure (React/Next.js Patterns, Node.js/Backend Patterns), so new sections follow the same pattern.
+
+## Research Findings
+
+### Web Sources
+- Cloudflare outage (Nov 2025) caused by a single `.unwrap()` on `Result::Err` in production — bare unwrap is the #1 Rust production killer
+- OWASP Smart Contract Top 10 (2025): Access Control is #1 by dollar loss ($953M in 2024), reentrancy is #5 ($35.7M)
+- Clippy organizes lints into correctness (deny), suspicious (warn), pedantic (allow) — maps directly to review severity
+- Semgrep/Slither organize rules by concern (security, correctness) not by language — per-language sections within one file is the standard
+
+### Expert Opinions (Twitter/X)
+- @rtfeldman: unwrap is a design mistake in Rust stdlib
+- @samczsun: documented Wormhole ($566M), Nomad ($150M+) exploits — access control and reentrancy dominate
+- @whitequark: warns against unsafe zealotry — `#![forbid(unsafe)]` doesn't make code correct
+- Trail of Bits: Slither catches known patterns but misses business logic flaws
+
+### Production Examples (GitHub)
+- rust-clippy: 700+ lints, category-severity system (correctness=deny, suspicious=warn)
+- crytic/slither: 90+ detectors, severity+confidence ratings, per-vulnerability files
+- rustsec/advisory-db: 8 vulnerability categories for dependency auditing
+
+### Official Guidance
+- Rustonomicon: 5 things unsafe unlocks, each requires manual invariant proof
+- Rust API Guidelines: C-QUESTION-MARK (use ?), C-GOOD-ERR (meaningful errors)
+- Solidity docs: checks-effects-interactions pattern, tx.origin is broken for auth
+- Solidity docs: private variables are publicly visible on-chain
+
+## Options Considered
+
+### Option A: Inline per-language sections (like React/Next.js)
+Add Rust Patterns and Solidity/Smart Contract Patterns sections alongside the existing React/Next.js and Node.js sections. Each section gets 5-7 bullet-point rules with one code example.
+**Evidence for:** Matches existing agent structure. Clippy/Slither both use severity-tagged rules. Keeps agent self-contained.
+**Evidence against:** Grows the file. Two code examples add ~30 lines.
+
+### Option B: Separate agent files per language
+Create code-reviewer-rust.md and code-reviewer-solidity.md.
+**Evidence for:** Zero growth on original file.
+**Evidence against:** Breaks the "broadest coverage" design. Requires dispatcher logic. No existing agents use this pattern.
+
+### Option C: Compressed checklist (no code examples)
+Add rules as bullet lists only, no code blocks.
+**Evidence for:** Minimal line growth (~25 lines per language).
+**Evidence against:** Existing sections all have code examples. Inconsistent UX.
+
+## Decision
+
+**Option A: Inline per-language sections with one code example each.**
+
+Rust section (~35 lines) covers:
+- Bare `unwrap()`/`expect()` in non-test code (panic risk)
+- `unsafe` blocks without `// SAFETY:` comments
+- Unnecessary `.clone()` hiding ownership problems
+- Missing `?` propagation (error swallowing)
+- `as` casts without truncation/sign checks (prefer `From`/`TryFrom`)
+- Mutex/RefCell held across `.await` (deadlock)
+- `Arc<T>` where T isn't Send+Sync
+
+Solidity section (~40 lines) covers:
+- Missing access control on state-changing functions
+- Reentrancy: external calls before state updates (checks-effects-interactions)
+- `tx.origin` for authentication (phishing vector)
+- Unchecked return values on `.send()`/`.call()`
+- Storage vs memory data location errors
+- Unbounded loops over storage (gas limit DoS)
+- `unchecked {}` blocks without overflow proofs
+
+One code example per language keeps consistency with existing sections. Total growth: ~75 lines (33%), within 40% budget.
+
+## Consequences
+
+### Positive
+- Agent reviews Rust and Solidity with evidence-backed checklist items
+- Consistent structure with existing React/Next.js and Node.js sections
+- Rules ordered by production impact (OWASP, Cloudflare incident data)
+
+### Negative
+- File grows from 224 to ~300 lines
+- No formal verification patterns (Solidity) — out of scope for review agent
+
+### Trade-offs
+- One code example per language (not two) — accepted to stay within 40% budget
+- No Rust API design guidelines (C-COMMON-TRAITS etc.) — too opinionated for a general reviewer
+
+## References
+1. OWASP Smart Contract Top 10 (2025) — authoritative vulnerability ranking
+2. Clippy lint categories — severity model for Rust
+3. Slither detector documentation — Solidity vulnerability taxonomy
+4. Rustonomicon — official unsafe Rust guidance
+5. Solidity Security Considerations — official security docs
+6. Cloudflare unwrap outage (2025) — real-world impact of bare unwrap
+
+---
+*Generated by orc-adr on 2026-03-15*

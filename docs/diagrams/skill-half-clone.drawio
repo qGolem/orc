@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="cli-anything" agent="cli-anything-drawio/1.0.0" version="24.0.0">
+  <diagram id="diagram_1773593681345690" name="Page-1">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="700" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="v_1773593696737470" value="&lt;b style=&quot;font-size:16px&quot;&gt;half-clone Skill Flow&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="200.0" y="15.0" width="300.0" height="30.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593696799951" value="&lt;b&gt;User invokes /orc:half-clone&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="175.0" y="65.0" width="350.0" height="45.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593696861521" value="&lt;b&gt;Get session ID + project path&lt;/b&gt;&lt;br&gt;&lt;i&gt;tail -1 ~/.claude/history.jsonl | jq&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="101.2" y="150.0" width="497.6" height="55.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593696920111" value="&lt;b&gt;Preview conversation&lt;/b&gt;&lt;br&gt;&lt;i&gt;half-clone-conversation.sh --preview&lt;/i&gt;&lt;br&gt;Verify first/last messages match" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="13.1" y="245.0" width="673.7" height="65.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593696975563" value="&lt;b&gt;Count clean user messages&lt;/b&gt;&lt;br&gt;&lt;i&gt;filter_clean_user_msgs -c&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="175.0" y="355.0" width="350.0" height="55.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593697034244" value="&lt;b&gt;Calculate halfway point&lt;/b&gt;&lt;br&gt;skip_count = total / 2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="175.0" y="450.0" width="350.0" height="50.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593697091993" value="&lt;b&gt;Generate new session UUID&lt;/b&gt;&lt;br&gt;&lt;i&gt;uuidgen&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="175.0" y="540.0" width="350.0" height="50.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593697152187" value="&lt;b&gt;Single-pass awk processing&lt;/b&gt;&lt;br&gt;Skip first N messages, remap UUIDs,&lt;br&gt;strip thinking blocks, halve token counts" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="-40.5" y="630.0" width="780.9" height="70.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593697217605" value="&lt;b&gt;Write new .jsonl&lt;/b&gt;&lt;br&gt;~/.claude/projects/.../{uuid}.jsonl" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="175.0" y="745.0" width="350.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593697277874" value="&lt;b&gt;Append to history.jsonl&lt;/b&gt;&lt;br&gt;[HALF-CLONE timestamp] tag" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="175.0" y="845.0" width="350.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593697339573" value="&lt;b&gt;Tell user: claude -r&lt;/b&gt;&lt;br&gt;Look for [HALF-CLONE timestamp]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="175.0" y="950.0" width="350.0" height="55.0" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593717942671" value="" style="edgeStyle=none;strokeWidth=1.5;strokeColor=#666666;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593696799951" target="v_1773593696861521">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593718004552" value="" style="edgeStyle=none;strokeWidth=1.5;strokeColor=#666666;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593696861521" target="v_1773593696920111">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593718063299" value="run" style="edgeStyle=none;strokeWidth=1.5;strokeColor=#666666;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593696920111" target="v_1773593696975563">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593718121705" value="" style="edgeStyle=none;strokeWidth=1.5;strokeColor=#666666;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593696975563" target="v_1773593697034244">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593718183174" value="" style="edgeStyle=none;strokeWidth=1.5;strokeColor=#666666;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593697034244" target="v_1773593697091993">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593718245104" value="" style="edgeStyle=none;strokeWidth=1.5;strokeColor=#666666;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593697091993" target="v_1773593697152187">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593718303169" value="" style="edgeStyle=none;strokeWidth=1.5;strokeColor=#666666;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593697152187" target="v_1773593697217605">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593718360621" value="" style="edgeStyle=none;strokeWidth=1.5;strokeColor=#666666;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593697217605" target="v_1773593697277874">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593718419279" value="" style="edgeStyle=none;strokeWidth=1.5;strokeColor=#666666;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593697277874" target="v_1773593697339573">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593732733187" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="30.0" y="1030.0" width="16.0" height="16.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593732905187" value="&lt;i style=&quot;font-size:11px&quot;&gt;User interaction&lt;/i&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="52.0" y="1027.0" width="120.0" height="22.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593732962704" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="180.0" y="1030.0" width="16.0" height="16.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593733136693" value="&lt;i style=&quot;font-size:11px&quot;&gt;Script execution&lt;/i&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="202.0" y="1027.0" width="120.0" height="22.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593733198892" value="" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="330.0" y="1028.0" width="16.0" height="18.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593733374795" value="&lt;i style=&quot;font-size:11px&quot;&gt;Output files&lt;/i&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="352.0" y="1027.0" width="100.0" height="22.0" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

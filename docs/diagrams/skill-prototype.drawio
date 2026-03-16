@@ -1,0 +1,254 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="cli-anything" agent="cli-anything-drawio/1.0.0" version="24.0.0">
+  <diagram id="diagram_prototype" name="Page-1">
+    <mxGraphModel dx="1400" dy="1800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="2600" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="&lt;b style=&quot;font-size:22px&quot;&gt;orc:prototype — Full-Stack Feature Prototyping Flow&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="250" y="15" width="900" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="entry" value="&lt;b&gt;/orc:prototype&lt;/b&gt;&lt;br&gt;&quot;feature description&quot;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="500" y="70" width="280" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="preflight" value="&lt;b&gt;Pre-flight&lt;/b&gt;&lt;br&gt;Check .prototype/state.json" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="520" y="170" width="240" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="preflight_decision" value="Session&lt;br&gt;exists?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="580" y="265" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="resume" value="&lt;b&gt;Resume&lt;/b&gt;&lt;br&gt;Skip to current_step" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="800" y="275" width="200" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="fresh" value="&lt;b&gt;Initialize&lt;/b&gt;&lt;br&gt;Create .prototype/ + state.json" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="500" y="390" width="280" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="phase1_box" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fafafa;strokeColor=#cccccc;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="480" width="1000" height="340" as="geometry" />
+        </mxCell>
+        <mxCell id="phase1_label" value="&lt;b style=&quot;font-size:16px;color:#333&quot;&gt;PHASE 1: Architecture &amp; Design&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="220" y="485" width="350" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="step1" value="&lt;b&gt;Step 1: Requirements Gathering&lt;/b&gt;&lt;br&gt;Interactive Q&amp;A (AskUserQuestion x6)&lt;br&gt;&lt;i style=&quot;color:#888;font-size:11px&quot;&gt;Output: 01-requirements.md&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="420" y="530" width="300" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="step2" value="&lt;b&gt;Step 2: Database Design&lt;/b&gt;&lt;br&gt;Task: general-purpose agent&lt;br&gt;&lt;i style=&quot;color:#888;font-size:11px&quot;&gt;Output: 02-database-design.md&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c8e6c9;strokeColor=#2e7d32;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="420" y="630" width="300" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="step3" value="&lt;b&gt;Step 3: Architecture&lt;/b&gt;&lt;br&gt;Task: general-purpose agent&lt;br&gt;&lt;i style=&quot;color:#888;font-size:11px&quot;&gt;Output: 03-architecture.md&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c8e6c9;strokeColor=#2e7d32;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="420" y="730" width="300" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="cp1_separator" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d6b656;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="200" y="860" width="1000" height="3" as="geometry" />
+        </mxCell>
+        <mxCell id="cp1" value="User approves&lt;br&gt;design?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="555" y="890" width="170" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="cp1_label" value="&lt;b style=&quot;font-size:14px;color:#d6b656&quot;&gt;CHECKPOINT 1&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="760" y="920" width="180" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cp1_reject" value="&lt;b&gt;Revise&lt;/b&gt;&lt;br&gt;Request changes" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="280" y="910" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="cp1_pause" value="&lt;b&gt;Pause&lt;/b&gt;&lt;br&gt;Save state" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="280" y="975" width="180" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="phase2_box" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fafafa;strokeColor=#cccccc;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="120" y="1040" width="1160" height="590" as="geometry" />
+        </mxCell>
+        <mxCell id="phase2_label" value="&lt;b style=&quot;font-size:16px;color:#333&quot;&gt;PHASE 2: Implementation&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="140" y="1045" width="300" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="step4" value="&lt;b&gt;Step 4: Database Implementation&lt;/b&gt;&lt;br&gt;Task: general-purpose agent&lt;br&gt;&lt;i style=&quot;color:#888;font-size:11px&quot;&gt;Output: 04-database-impl.md&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c8e6c9;strokeColor=#2e7d32;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="420" y="1090" width="300" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="step5" value="&lt;b&gt;Step 5: Backend Implementation&lt;/b&gt;&lt;br&gt;Task: general-purpose agent&lt;br&gt;&lt;i style=&quot;color:#888;font-size:11px&quot;&gt;Output: 05-backend-impl.md&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c8e6c9;strokeColor=#2e7d32;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="420" y="1190" width="300" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="step6_decision" value="Design&lt;br&gt;system?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="580" y="1300" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="step6_vibe" value="&lt;b&gt;Step 6a: Frontend (vibe-code)&lt;/b&gt;&lt;br&gt;Skill(&quot;orc:vibe-code&quot;)&lt;br&gt;&lt;i style=&quot;color:#888;font-size:11px&quot;&gt;Design system + visual QA&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="790" y="1310" width="280" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="step6_general" value="&lt;b&gt;Step 6b: Frontend (general)&lt;/b&gt;&lt;br&gt;Task: general-purpose agent" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c8e6c9;strokeColor=#2e7d32;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="220" y="1310" width="270" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="step6_output" value="&lt;i style=&quot;color:#888;font-size:11px&quot;&gt;Output: 06-frontend-impl.md&lt;/i&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="505" y="1400" width="190" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="step7_label" value="&lt;b style=&quot;font-size:13px&quot;&gt;Step 7: Parallel Verification&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;color:#888;font-size:11px&quot;&gt;3 agents simultaneously (run_in_background)&lt;/i&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="380" y="1440" width="380" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="step7a" value="&lt;b&gt;7a: Test Suite&lt;/b&gt;&lt;br&gt;general-purpose&lt;br&gt;&lt;i style=&quot;font-size:10px&quot;&gt;Unit + integration + E2E&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c8e6c9;strokeColor=#2e7d32;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="170" y="1490" width="240" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="step7b" value="&lt;b&gt;7b: Security Review&lt;/b&gt;&lt;br&gt;orc:security-reviewer&lt;br&gt;&lt;i style=&quot;font-size:10px&quot;&gt;OWASP Top 10, auth, XSS&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="450" y="1490" width="240" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="step7c" value="&lt;b&gt;7c: Performance Review&lt;/b&gt;&lt;br&gt;orc:performance-engineer&lt;br&gt;&lt;i style=&quot;font-size:10px&quot;&gt;N+1, indexes, caching&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="730" y="1490" width="260" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="step7_merge" value="&lt;b&gt;Consolidate Results&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;color:#888;font-size:11px&quot;&gt;Output: 07-testing.md&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="430" y="1585" width="280" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="cp2_separator" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d6b656;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="200" y="1670" width="1000" height="3" as="geometry" />
+        </mxCell>
+        <mxCell id="cp2" value="User approves&lt;br&gt;quality?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="555" y="1700" width="170" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="cp2_label" value="&lt;b style=&quot;font-size:14px;color:#d6b656&quot;&gt;CHECKPOINT 2&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="760" y="1730" width="180" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cp2_reject" value="&lt;b&gt;Fix Issues&lt;/b&gt;&lt;br&gt;Address findings" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="280" y="1720" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="cp2_pause" value="&lt;b&gt;Pause&lt;/b&gt;&lt;br&gt;Save state" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="280" y="1785" width="180" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="phase3_box" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fafafa;strokeColor=#cccccc;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="1860" width="1000" height="270" as="geometry" />
+        </mxCell>
+        <mxCell id="phase3_label" value="&lt;b style=&quot;font-size:16px;color:#333&quot;&gt;PHASE 3: Delivery&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="220" y="1865" width="250" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="step8" value="&lt;b&gt;Step 8: Deployment&lt;/b&gt;&lt;br&gt;Task: orc:deployment-engineer&lt;br&gt;&lt;i style=&quot;color:#888;font-size:11px&quot;&gt;CI/CD, feature flags, monitoring&lt;/i&gt;&lt;br&gt;&lt;i style=&quot;color:#888;font-size:11px&quot;&gt;Output: 08-deployment.md&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="400" y="1910" width="340" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="step9" value="&lt;b&gt;Step 9: Documentation&lt;/b&gt;&lt;br&gt;Task: general-purpose agent&lt;br&gt;&lt;i style=&quot;color:#888;font-size:11px&quot;&gt;API docs, ADR, handoff summary&lt;/i&gt;&lt;br&gt;&lt;i style=&quot;color:#888;font-size:11px&quot;&gt;Output: 09-documentation.md&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c8e6c9;strokeColor=#2e7d32;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="400" y="2020" width="340" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="complete" value="&lt;b&gt;Complete&lt;/b&gt;&lt;br&gt;.prototype/ contains 9 output files + state.json" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="420" y="2180" width="300" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="outputs_label" value="&lt;b style=&quot;font-size:12px;color:#666&quot;&gt;OUTPUT FILES&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="525" width="130" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="out_files" value="01-requirements.md&lt;br&gt;02-database-design.md&lt;br&gt;03-architecture.md&lt;br&gt;04-database-impl.md&lt;br&gt;05-backend-impl.md&lt;br&gt;06-frontend-impl.md&lt;br&gt;07-testing.md&lt;br&gt;08-deployment.md&lt;br&gt;09-documentation.md&lt;br&gt;&lt;b&gt;state.json&lt;/b&gt;" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=0.15;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="555" width="200" height="175" as="geometry" />
+        </mxCell>
+        <mxCell id="e_entry_preflight" value="" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="entry" target="preflight">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_preflight_decision" value="" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="preflight" target="preflight_decision">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_decision_resume" value="Yes" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="preflight_decision" target="resume">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_decision_fresh" value="No" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="preflight_decision" target="fresh">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_resume_fresh" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;dashed=1;strokeColor=#999999;" edge="1" parent="1" source="resume" target="step1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="900" y="565" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_fresh_step1" value="" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=1" edge="1" parent="1" source="fresh" target="step1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_step1_step2" value="" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=1" edge="1" parent="1" source="step1" target="step2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_step2_step3" value="" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=1" edge="1" parent="1" source="step2" target="step3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_step3_cp1" value="" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=1" edge="1" parent="1" source="step3" target="cp1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_cp1_reject" value="Reject" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="cp1" target="cp1_reject">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_cp1_reject_loop" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;dashed=1;strokeColor=#b85450;strokeWidth=2;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="cp1_reject" target="step2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="250" y="935" />
+              <mxPoint x="250" y="665" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_cp1_pause" value="Pause" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="cp1" target="cp1_pause">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_cp1_step4" value="Approve" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=1" edge="1" parent="1" source="cp1" target="step4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_step4_step5" value="" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=1" edge="1" parent="1" source="step4" target="step5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_step5_step6d" value="" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=1" edge="1" parent="1" source="step5" target="step6_decision">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_step6d_vibe" value="Yes" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="step6_decision" target="step6_vibe">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_step6d_general" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="step6_decision" target="step6_general">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_step6_vibe_merge" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="step6_vibe" target="step7b">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="930" y="1430" />
+              <mxPoint x="630" y="1430" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_step6_general_merge" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="step6_general" target="step7a">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="355" y="1430" />
+              <mxPoint x="230" y="1430" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_fanout_7a" value="" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;strokeColor=#2e7d32;rounded=1" edge="1" parent="1" source="step7_label" target="step7a">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_fanout_7b" value="" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;strokeColor=#9673a6;rounded=1" edge="1" parent="1" source="step7_label" target="step7b">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_fanout_7c" value="" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;strokeColor=#9673a6;rounded=1" edge="1" parent="1" source="step7_label" target="step7c">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_7a_merge" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="step7a" target="step7_merge">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_7b_merge" value="" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=1" edge="1" parent="1" source="step7b" target="step7_merge">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_7c_merge" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="step7c" target="step7_merge">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_merge_cp2" value="" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=1" edge="1" parent="1" source="step7_merge" target="cp2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_cp2_reject" value="Reject" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="cp2" target="cp2_reject">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_cp2_reject_loop" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;dashed=1;strokeColor=#b85450;strokeWidth=2;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="cp2_reject" target="step7a">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="155" y="1745" />
+              <mxPoint x="155" y="1523" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_cp2_pause" value="Pause" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="cp2" target="cp2_pause">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_cp2_step8" value="Approve" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=1" edge="1" parent="1" source="cp2" target="step8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_step8_step9" value="" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=1" edge="1" parent="1" source="step8" target="step9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_step9_complete" value="" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=1" edge="1" parent="1" source="step9" target="complete">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

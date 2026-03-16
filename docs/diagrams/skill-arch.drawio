@@ -1,0 +1,384 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="cli-anything" agent="cli-anything-drawio/1.0.0" version="24.0.0">
+  <diagram id="diagram_arch" name="Page-1">
+    <mxGraphModel dx="1500" dy="2700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="2700" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- ═══════════ TITLE ═══════════ -->
+        <mxCell id="title" value="&lt;b style=&quot;font-size:22px&quot;&gt;orc:arch — Rust Project Orchestrator Flow&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="270" y="15" width="900" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════ ENTRY ═══════════ -->
+        <mxCell id="entry" value="&lt;b&gt;/orc:arch&lt;/b&gt;&lt;br&gt;&quot;feature description&quot; [--crate bin|lib|workspace] [--async]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="380" y="70" width="380" height="55" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════ PREFLIGHT ═══════════ -->
+        <mxCell id="preflight" value="&lt;b&gt;Pre-flight&lt;/b&gt;&lt;br&gt;Check .arch/state.json" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="430" y="165" width="280" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="preflight_decision" value="Session&lt;br&gt;exists?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="510" y="255" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="resume" value="&lt;b&gt;Resume&lt;/b&gt;&lt;br&gt;Skip to current_step" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="740" y="270" width="200" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="init" value="&lt;b&gt;Initialize&lt;/b&gt;&lt;br&gt;Create .arch/ + state.json&lt;br&gt;Detect crate type + async runtime" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="400" y="385" width="340" height="55" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════ PHASE 1 BOX ═══════════ -->
+        <mxCell id="phase1_box" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fafafa;strokeColor=#cccccc;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="140" y="480" width="1120" height="310" as="geometry" />
+        </mxCell>
+        <mxCell id="phase1_label" value="&lt;b style=&quot;font-size:16px;color:#333&quot;&gt;PHASE 1: Design (Steps 1-2)&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="160" y="485" width="350" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- Step 1: Requirements (interactive, BLUE) -->
+        <mxCell id="step1" value="&lt;b&gt;Step 1: Requirements Gathering&lt;/b&gt;&lt;br&gt;Interactive Q&amp;A (AskUserQuestion x8)&lt;br&gt;&lt;i style=&quot;color:#888;font-size:11px&quot;&gt;Output: .arch/01-requirements.md&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="380" y="530" width="340" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- Step 2: Architecture Design (standalone Task, GREEN) -->
+        <mxCell id="step2" value="&lt;b&gt;Step 2: Architecture Design&lt;/b&gt;&lt;br&gt;standalone Task (opus)&lt;br&gt;&lt;i style=&quot;color:#888;font-size:11px&quot;&gt;Output: .arch/02-architecture.md&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c8e6c9;strokeColor=#2e7d32;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="380" y="640" width="340" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- Asset: rust-architect for Step 2 -->
+        <mxCell id="asset_step2" value="&lt;i style=&quot;font-size:11px&quot;&gt;Reads from disk:&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:11px&quot;&gt;rust-architect&lt;/b&gt;" style="shape=note;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;size=12;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="800" y="645" width="160" height="55" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════ CHECKPOINT 1 ═══════════ -->
+        <mxCell id="cp1_separator" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#9673a6;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="140" y="825" width="820" height="3" as="geometry" />
+        </mxCell>
+        <mxCell id="cp1" value="User approves&lt;br&gt;design?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="480" y="855" width="170" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="cp1_label" value="&lt;b style=&quot;font-size:14px;color:#9673a6&quot;&gt;CHECKPOINT 1&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="690" y="885" width="180" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cp1_reject" value="&lt;b&gt;Revise&lt;/b&gt;&lt;br&gt;Request changes" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="210" y="880" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="cp1_pause" value="&lt;b&gt;Pause&lt;/b&gt;&lt;br&gt;Save state" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="210" y="945" width="180" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════ PHASE 2 BOX ═══════════ -->
+        <mxCell id="phase2_box" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fafafa;strokeColor=#cccccc;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="1020" width="1300" height="640" as="geometry" />
+        </mxCell>
+        <mxCell id="phase2_label" value="&lt;b style=&quot;font-size:16px;color:#333&quot;&gt;PHASE 2: Implementation (Steps 3-5)&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="120" y="1025" width="400" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- Step 3: Core Implementation (standalone Task, GREEN) -->
+        <mxCell id="step3" value="&lt;b&gt;Step 3: Core Implementation&lt;/b&gt;&lt;br&gt;standalone Task (opus)&lt;br&gt;&lt;i style=&quot;color:#888;font-size:11px&quot;&gt;Output: .arch/03-implementation.md&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c8e6c9;strokeColor=#2e7d32;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="380" y="1065" width="340" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- Assets for Step 3 -->
+        <mxCell id="asset_step3a" value="&lt;i style=&quot;font-size:11px&quot;&gt;Reads from disk:&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:11px&quot;&gt;rust-skills&lt;/b&gt;" style="shape=note;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;size=12;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="800" y="1055" width="150" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="asset_step3b" value="&lt;i style=&quot;font-size:11px&quot;&gt;Embedded in prompt:&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:11px&quot;&gt;rust-expert&lt;/b&gt;" style="shape=note;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;size=12;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="800" y="1110" width="160" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Step 4: Test Suite (standalone Task, GREEN) -->
+        <mxCell id="step4" value="&lt;b&gt;Step 4: Test Suite&lt;/b&gt;&lt;br&gt;standalone Task (opus)&lt;br&gt;&lt;i style=&quot;color:#888;font-size:11px&quot;&gt;Output: .arch/04-tests.md&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c8e6c9;strokeColor=#2e7d32;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="380" y="1175" width="340" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- Step 5: Parallel Review Wave header -->
+        <mxCell id="step5_header" value="&lt;b style=&quot;font-size:13px&quot;&gt;Step 5: Parallel Review Wave&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;color:#888;font-size:11px&quot;&gt;4 teammates simultaneously (run_in_background)&lt;/i&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="330" y="1290" width="380" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Team zone container (AMBER dashed) -->
+        <mxCell id="team_zone" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fffbf0;strokeColor=#d6b656;dashed=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="130" y="1340" width="1240" height="280" as="geometry" />
+        </mxCell>
+        <mxCell id="team_create_label" value="&lt;b style=&quot;font-size:11px;color:#d6b656&quot;&gt;TeamCreate(&apos;arch-review&apos;)&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="145" y="1345" width="240" height="25" as="geometry" />
+        </mxCell>
+
+        <!-- 4 Teammates (AMBER) -->
+        <mxCell id="tm_rust" value="&lt;b&gt;w1-rust-review&lt;/b&gt;&lt;br&gt;Skill: rust-skills&lt;br&gt;&lt;i style=&quot;color:#888;font-size:10px&quot;&gt;sonnet | 05a-rust-review.md&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="155" y="1385" width="255" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="tm_security" value="&lt;b&gt;w1-security&lt;/b&gt;&lt;br&gt;Skill: zeroize-audit (conditional)&lt;br&gt;&lt;i style=&quot;color:#888;font-size:10px&quot;&gt;sonnet | 05b-security-review.md&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="435" y="1385" width="265" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="tm_fuzz" value="&lt;b&gt;w1-fuzz&lt;/b&gt;&lt;br&gt;Skill: cargo-fuzz&lt;br&gt;&lt;i style=&quot;color:#888;font-size:10px&quot;&gt;sonnet | 05c-fuzzing.md&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="725" y="1385" width="240" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="tm_clippy" value="&lt;b&gt;w1-clippy&lt;/b&gt;&lt;br&gt;cargo clippy + fmt + build&lt;br&gt;&lt;i style=&quot;color:#888;font-size:10px&quot;&gt;sonnet | 05d-lint.md&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="990" y="1385" width="255" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- Consolidate -->
+        <mxCell id="consolidate" value="&lt;b&gt;Consolidate Results&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;color:#888;font-size:11px&quot;&gt;Output: .arch/05-review.md (aggregates 05a-05d)&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="360" y="1495" width="380" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- TeamDelete -->
+        <mxCell id="team_delete_label" value="&lt;b style=&quot;font-size:11px;color:#d6b656&quot;&gt;TeamDelete(&apos;arch-review&apos;)&lt;/b&gt;" style="text;html=1;align=right;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="1590" width="240" height="25" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════ CHECKPOINT 2 ═══════════ -->
+        <mxCell id="cp2_separator" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#9673a6;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="140" y="1700" width="820" height="3" as="geometry" />
+        </mxCell>
+        <mxCell id="cp2" value="User approves&lt;br&gt;quality?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="480" y="1730" width="170" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="cp2_label" value="&lt;b style=&quot;font-size:14px;color:#9673a6&quot;&gt;CHECKPOINT 2&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="690" y="1760" width="180" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cp2_reject" value="&lt;b&gt;Revise&lt;/b&gt;&lt;br&gt;Address findings" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="210" y="1755" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="cp2_pause" value="&lt;b&gt;Pause&lt;/b&gt;&lt;br&gt;Save state" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="210" y="1820" width="180" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════ PHASE 3 BOX ═══════════ -->
+        <mxCell id="phase3_box" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fafafa;strokeColor=#cccccc;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="140" y="1900" width="1120" height="280" as="geometry" />
+        </mxCell>
+        <mxCell id="phase3_label" value="&lt;b style=&quot;font-size:16px;color:#333&quot;&gt;PHASE 3: Fixes &amp; Delivery (Steps 6-7)&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="160" y="1905" width="400" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- Step 6: Fix Critical (standalone Task, GREEN, conditional) -->
+        <mxCell id="step6" value="&lt;b&gt;Step 6: Fix Critical Issues&lt;/b&gt;&lt;br&gt;standalone Task (opus) — conditional&lt;br&gt;&lt;i style=&quot;color:#888;font-size:11px&quot;&gt;Output: .arch/06-fixes.md&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c8e6c9;strokeColor=#2e7d32;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="380" y="1950" width="340" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- Step 7: Documentation (standalone Task, GREEN) -->
+        <mxCell id="step7" value="&lt;b&gt;Step 7: Documentation&lt;/b&gt;&lt;br&gt;standalone Task (sonnet)&lt;br&gt;&lt;i style=&quot;color:#888;font-size:11px&quot;&gt;Output: .arch/07-documentation.md&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c8e6c9;strokeColor=#2e7d32;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="380" y="2060" width="340" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- Asset: rust-architect for Step 7 -->
+        <mxCell id="asset_step7" value="&lt;i style=&quot;font-size:11px&quot;&gt;Reads from disk:&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:11px&quot;&gt;rust-architect&lt;/b&gt;" style="shape=note;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;size=12;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="800" y="2065" width="160" height="55" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════ COMPLETE ═══════════ -->
+        <mxCell id="complete" value="&lt;b&gt;Complete&lt;/b&gt;&lt;br&gt;.arch/ contains 7 output files + state.json" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="380" y="2240" width="340" height="55" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════ OUTPUT FILES SIDEBAR ═══════════ -->
+        <mxCell id="outputs_label" value="&lt;b style=&quot;font-size:12px;color:#666&quot;&gt;OUTPUT FILES (.arch/)&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="490" width="200" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="out_files" value="01-requirements.md&lt;br&gt;02-architecture.md&lt;br&gt;03-implementation.md&lt;br&gt;04-tests.md&lt;br&gt;05-review.md&lt;br&gt;&amp;nbsp;&amp;nbsp;(05a-rust-review.md)&lt;br&gt;&amp;nbsp;&amp;nbsp;(05b-security-review.md)&lt;br&gt;&amp;nbsp;&amp;nbsp;(05c-fuzzing.md)&lt;br&gt;&amp;nbsp;&amp;nbsp;(05d-lint.md)&lt;br&gt;06-fixes.md&lt;br&gt;07-documentation.md&lt;br&gt;&lt;b&gt;state.json&lt;/b&gt;" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=0.12;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="520" width="220" height="210" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════ ASSET LEGEND ═══════════ -->
+        <mxCell id="legend_label" value="&lt;b style=&quot;font-size:12px;color:#666&quot;&gt;ASSET WIRING&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="1035" y="760" width="140" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_box" value="&lt;b&gt;rust-architect&lt;/b&gt; → Steps 2, 7&lt;br&gt;&lt;b&gt;rust-skills&lt;/b&gt; → Steps 3, 5&lt;br&gt;&lt;b&gt;rust-expert&lt;/b&gt; → Step 3&lt;br&gt;&lt;b&gt;cargo-fuzz&lt;/b&gt; → Step 5&lt;br&gt;&lt;b&gt;zeroize-audit&lt;/b&gt; → Step 5&lt;br&gt;&lt;b&gt;property-testing&lt;/b&gt; → Step 4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=11;align=left;spacingLeft=10;verticalAlign=top;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry x="995" y="790" width="230" height="115" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════ COLOR LEGEND ═══════════ -->
+        <mxCell id="color_legend_label" value="&lt;b style=&quot;font-size:12px;color:#666&quot;&gt;LEGEND&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="930" width="90" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_blue" value="Interactive step" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="960" width="120" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_green" value="standalone Task" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c8e6c9;strokeColor=#2e7d32;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1130" y="960" width="120" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_amber" value="Team / Teammate" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="995" width="120" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_purple" value="Checkpoint" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1130" y="995" width="120" height="25" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════ EDGES ═══════════ -->
+
+        <!-- Entry → Preflight -->
+        <mxCell id="e_entry_preflight" value="" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="entry" target="preflight">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Preflight → Decision -->
+        <mxCell id="e_preflight_decision" value="" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="preflight" target="preflight_decision">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Decision → Resume (Yes, right) -->
+        <mxCell id="e_decision_resume" value="Yes" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="preflight_decision" target="resume">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Decision → Initialize (No, down) -->
+        <mxCell id="e_decision_init" value="No" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="preflight_decision" target="init">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Resume → Step 1 (dashed, routes down) -->
+        <mxCell id="e_resume_step1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;dashed=1;strokeColor=#999999;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="resume" target="step1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="840" y="565" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Initialize → Step 1 -->
+        <mxCell id="e_init_step1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="init" target="step1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Step 1 → Step 2 -->
+        <mxCell id="e_step1_step2" value="" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="step1" target="step2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Step 2 ← Asset annotation -->
+        <mxCell id="e_asset_step2" value="" style="edgeStyle=none;dashed=1;strokeColor=#999999;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;" edge="1" parent="1" source="asset_step2" target="step2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Step 2 → CP1 -->
+        <mxCell id="e_step2_cp1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="step2" target="cp1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- CP1 → Reject (left) -->
+        <mxCell id="e_cp1_reject" value="Reject" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="cp1" target="cp1_reject">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Reject → Step 2 (loop back, dashed red) -->
+        <mxCell id="e_cp1_reject_loop" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;dashed=1;strokeColor=#b85450;strokeWidth=2;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="cp1_reject" target="step2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="180" y="905" />
+              <mxPoint x="180" y="675" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- CP1 → Pause -->
+        <mxCell id="e_cp1_pause" value="Pause" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="cp1" target="cp1_pause">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- CP1 → Step 3 (Approve, down) -->
+        <mxCell id="e_cp1_step3" value="Approve" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="cp1" target="step3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Step 3 ← Asset annotations -->
+        <mxCell id="e_asset_step3a" value="" style="edgeStyle=none;dashed=1;strokeColor=#999999;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;endArrow=none;" edge="1" parent="1" source="asset_step3a" target="step3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_asset_step3b" value="" style="edgeStyle=none;dashed=1;strokeColor=#999999;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;endArrow=none;" edge="1" parent="1" source="asset_step3b" target="step3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Step 3 → Step 4 -->
+        <mxCell id="e_step3_step4" value="" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="step3" target="step4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Step 4 → Step 5 header/teammates -->
+        <mxCell id="e_step4_step5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="step4" target="step5_header">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Fan-out: header → 4 teammates -->
+        <mxCell id="e_fanout_rust" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;dashed=1;strokeColor=#d6b656;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="step5_header" target="tm_rust">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_fanout_security" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;dashed=1;strokeColor=#d6b656;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="step5_header" target="tm_security">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_fanout_fuzz" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;dashed=1;strokeColor=#d6b656;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="step5_header" target="tm_fuzz">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_fanout_clippy" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;dashed=1;strokeColor=#d6b656;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="step5_header" target="tm_clippy">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Fan-in: 4 teammates → Consolidate -->
+        <mxCell id="e_rust_consolidate" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.15;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="tm_rust" target="consolidate">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_security_consolidate" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.38;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="tm_security" target="consolidate">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_fuzz_consolidate" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.62;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="tm_fuzz" target="consolidate">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_clippy_consolidate" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.85;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="tm_clippy" target="consolidate">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Consolidate → CP2 -->
+        <mxCell id="e_consolidate_cp2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="consolidate" target="cp2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- CP2 → Reject (left) -->
+        <mxCell id="e_cp2_reject" value="Reject" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="cp2" target="cp2_reject">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- CP2 Reject → loop back -->
+        <mxCell id="e_cp2_reject_loop" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;dashed=1;strokeColor=#b85450;strokeWidth=2;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="cp2_reject" target="step3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="180" y="1780" />
+              <mxPoint x="180" y="1100" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- CP2 → Pause -->
+        <mxCell id="e_cp2_pause" value="Pause" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="cp2" target="cp2_pause">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- CP2 → Step 6 (Approve, down) -->
+        <mxCell id="e_cp2_step6" value="Approve" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="cp2" target="step6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Step 6 → Step 7 -->
+        <mxCell id="e_step6_step7" value="" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="step6" target="step7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Step 7 ← Asset annotation -->
+        <mxCell id="e_asset_step7" value="" style="edgeStyle=none;dashed=1;strokeColor=#999999;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;" edge="1" parent="1" source="asset_step7" target="step7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Step 7 → Complete -->
+        <mxCell id="e_step7_complete" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="step7" target="complete">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,271 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="cli-anything" agent="cli-anything-drawio/1.0.0" version="24.0.0">
+  <diagram id="diagram_1773593649400040" name="Page-1">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="2800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="v_1773593657039895" value="&lt;b style=&quot;font-size:20px&quot;&gt;orc:orc-generate — Plan Generation Flow&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="350.0" y="20.0" width="500.0" height="40.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593657097551" value="Start" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="580.0" y="80.0" width="100.0" height="40.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593657159309" value="&lt;b&gt;Read Context&lt;/b&gt;&lt;br&gt;PROJECT.md + STATE.md&lt;br&gt;+ research/SUMMARY.md" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="403.3" y="150.0" width="413.4" height="70.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593657216610" value="&lt;b&gt;Design Phase Breakdown&lt;/b&gt;&lt;br&gt;Atomic tasks, dependency order" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="410.9" y="250.0" width="398.1" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593657273907" value="&lt;b&gt;AskUserQuestion&lt;/b&gt;&lt;br&gt;Approve phase breakdown" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="470.0" y="340.0" width="280.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593657328377" value="&lt;b&gt;Write ROADMAP.md&lt;/b&gt;&lt;br&gt;Phase overview + requirement IDs" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="470.0" y="430.0" width="280.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593666550046" value="&lt;b style=&quot;font-size:14px&quot;&gt;FOR EACH PHASE N&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0f4f8;strokeColor=#4a6785;dashed=1;verticalAlign=top;strokeWidth=2;opacity=50;" vertex="1" parent="1">
+          <mxGeometry x="60.0" y="530.0" width="1140.0" height="1930.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593666611659" value="&lt;b&gt;Pre-flight Cleanup&lt;/b&gt;&lt;br&gt;Check orphaned teams&lt;br&gt;+ mkdir phase dir" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="399.5" y="570.0" width="421.1" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593666673199" value="&lt;b&gt;TeamCreate&lt;/b&gt;&lt;br&gt;plan-$slug-phase-N" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="470.0" y="660.0" width="280.0" height="50.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593666736343" value="&lt;b&gt;Spawn Planner&lt;/b&gt;&lt;br&gt;&lt;i&gt;orc-planner (opus)&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="100.0" y="750.0" width="260.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593666797936" value="&lt;b&gt;Spawn Checker&lt;/b&gt;&lt;br&gt;&lt;i&gt;orc-plan-checker (opus)&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="500.0" y="750.0" width="260.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593666857171" value="&lt;b&gt;Spawn Sentinel&lt;/b&gt;&lt;br&gt;&lt;i&gt;orc-adr-sentinel (opus)&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="900.0" y="750.0" width="260.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593678056208" value="&lt;b style=&quot;font-size:13px&quot;&gt;CONVERGENCE LOOP (max 3 rounds)&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f0f8;strokeColor=#9673a6;dashed=1;verticalAlign=top;strokeWidth=2;opacity=50;" vertex="1" parent="1">
+          <mxGeometry x="100.0" y="860.0" width="800.0" height="650.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593678115671" value="&lt;b&gt;Planner drafts PLAN.md&lt;/b&gt;&lt;br&gt;Load context, create plan&lt;br&gt;with task dependencies" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="15.9" y="920.0" width="528.3" height="70.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593678177551" value="&lt;b&gt;SendMessage&lt;/b&gt;&lt;br&gt;Planner notifies Checker&lt;br&gt;+ Sentinel" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="140.0" y="1020.0" width="280.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593678237125" value="&lt;b&gt;Checker verifies PLAN.md&lt;/b&gt;&lt;br&gt;9 quality dimensions&lt;br&gt;Appends to FINDINGS.md" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="457.4" y="1010.0" width="505.3" height="70.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593678297788" value="&lt;b&gt;PASSED?&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="630.0" y="1100.0" width="140.0" height="80.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593678358158" value="&lt;b&gt;SendMessage&lt;/b&gt;&lt;br&gt;Checker sends ISSUES&lt;br&gt;to Planner" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="560.0" y="1200.0" width="300.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593678417578" value="&lt;b&gt;Round&lt;br&gt;&amp;lt; 3?&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="200.0" y="1170.0" width="120.0" height="80.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593678478605" value="&lt;b&gt;Planner revises PLAN.md&lt;/b&gt;&lt;br&gt;Address checker issues" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="140.0" y="1310.0" width="280.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593690480367" value="&lt;b&gt;AskUserQuestion&lt;/b&gt;&lt;br&gt;Stuck after 3 rounds&lt;br&gt;Force / Guidance / Abandon" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="386.5" y="1560.0" width="467.0" height="70.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593690539564" value="&lt;b&gt;Sentinel Report&lt;/b&gt;&lt;br&gt;ADR deviation check&lt;br&gt;Present to user if significant" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="920.0" y="1225.0" width="490.0" height="80.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593690603206" value="&lt;b&gt;Write PLAN.md&lt;/b&gt;&lt;br&gt;phases/0N-name/PLAN.md" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="470.0" y="1670.0" width="280.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_fix_sentinel_diamond" value="&lt;b&gt;Sentinel&lt;br&gt;deviations?&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="535.0" y="1770.0" width="150.0" height="80.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_fix_sentinel_ask" value="&lt;b&gt;AskUserQuestion&lt;/b&gt;&lt;br&gt;Present sentinel deviations&lt;br&gt;to user" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="100.0" y="1780.0" width="360.0" height="70.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593690664458" value="&lt;b&gt;Shutdown&lt;/b&gt;&lt;br&gt;SendMessage shutdown_request&lt;br&gt;to all 3 teammates" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="403.3" y="2030.0" width="413.4" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593690725641" value="&lt;b&gt;Wait for 3 shutdown&lt;br&gt;confirmations&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="470.0" y="2130.0" width="280.0" height="50.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593690787087" value="&lt;b&gt;TeamDelete&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="470.0" y="2220.0" width="280.0" height="40.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593690848473" value="&lt;b&gt;More&lt;br&gt;phases?&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="540.0" y="2300.0" width="140.0" height="80.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593690909643" value="&lt;b&gt;Report Completion&lt;/b&gt;&lt;br&gt;List all PLAN.md files&lt;br&gt;Note force-proceeded phases" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="357.4" y="2510.0" width="505.3" height="70.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593690971786" value="End" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="570.0" y="2610.0" width="100.0" height="40.0" as="geometry" />
+        </mxCell>
+        <!-- Existing edges (unchanged) -->
+        <mxCell id="e_1773593746065739" value="" style="edgeStyle=none;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593657097551" target="v_1773593657159309">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593746125612" value="" style="edgeStyle=none;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593657159309" target="v_1773593657216610">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593746187816" value="" style="edgeStyle=none;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593657216610" target="v_1773593657273907">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593746260243" value="" style="edgeStyle=none;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593657273907" target="v_1773593657328377">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593746318846" value="" style="edgeStyle=orthogonalEdgeStyle;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=1" edge="1" parent="1" source="v_1773593657328377" target="v_1773593666611659">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593746377020" value="" style="edgeStyle=orthogonalEdgeStyle;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=1" edge="1" parent="1" source="v_1773593666611659" target="v_1773593666673199">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593746436262" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593666673199" target="v_1773593666736343">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593746496094" value="" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=1" edge="1" parent="1" source="v_1773593666673199" target="v_1773593666797936">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593746553907" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593666673199" target="v_1773593666857171">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593759513868" value="" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=1" edge="1" parent="1" source="v_1773593666736343" target="v_1773593678115671">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593759573698" value="" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=1" edge="1" parent="1" source="v_1773593678115671" target="v_1773593678177551">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593759637161" value="notify" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#82b366;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593678177551" target="v_1773593678237125">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593759695115" value="notify" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#d79b00;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593678177551" target="v_1773593690539564">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593759755077" value="" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=1" edge="1" parent="1" source="v_1773593678237125" target="v_1773593678297788">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593759813709" value="YES" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593678297788" target="v_1773593690603206">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593759873021" value="NO" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=1" edge="1" parent="1" source="v_1773593678297788" target="v_1773593678358158">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593759933794" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#9673a6;strokeWidth=2;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593678358158" target="v_1773593678417578">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593759993545" value="YES" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=1" edge="1" parent="1" source="v_1773593678417578" target="v_1773593678478605">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593760061904" value="re-notify" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#82b366;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593678478605" target="v_1773593678177551">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593760122466" value="NO (stuck)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#b85450;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593678417578" target="v_1773593690480367">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- FIX Issue 2: Three separate edges from stuck AskUserQuestion -->
+        <mxCell id="e_fix_force" value="force" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593690480367" target="v_1773593690603206">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_fix_guidance" value="guidance" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#82b366;strokeWidth=2;dashed=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593690480367" target="v_1773593678478605">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="80" y="1595" />
+              <mxPoint x="80" y="1380" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_fix_abandon" value="abandon" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#b85450;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593690480367" target="v_1773593690664458">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="890" y="1595" />
+              <mxPoint x="890" y="2060" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <!-- FIX Issue 1: Sentinel Report path — Write PLAN.md → diamond → Shutdown -->
+        <mxCell id="e_fix_writeplan_diamond" value="" style="edgeStyle=none;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593690603206" target="v_fix_sentinel_diamond">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_fix_sentinel_to_diamond" value="report" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#d79b00;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593690539564" target="v_fix_sentinel_diamond">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1165" y="1810" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_fix_diamond_yes" value="YES" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#d79b00;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0" edge="1" parent="1" source="v_fix_sentinel_diamond" target="v_fix_sentinel_ask">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_fix_diamond_no" value="NO" style="edgeStyle=none;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_fix_sentinel_diamond" target="v_1773593690664458">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_fix_sentinelask_shutdown" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0" edge="1" parent="1" source="v_fix_sentinel_ask" target="v_1773593690664458">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="2060" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <!-- Remaining edges below the fix area (targets moved down) -->
+        <mxCell id="e_1773593768809907" value="" style="edgeStyle=orthogonalEdgeStyle;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=1" edge="1" parent="1" source="v_1773593690664458" target="v_1773593690725641">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593768869778" value="" style="edgeStyle=orthogonalEdgeStyle;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=1" edge="1" parent="1" source="v_1773593690725641" target="v_1773593690787087">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593768928978" value="" style="edgeStyle=orthogonalEdgeStyle;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=1" edge="1" parent="1" source="v_1773593690787087" target="v_1773593690848473">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593768987825" value="YES" style="edgeStyle=orthogonalEdgeStyle;rounded=0;dashed=1;strokeWidth=2;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593690848473" target="v_1773593666611659">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593769047213" value="NO" style="edgeStyle=orthogonalEdgeStyle;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=1" edge="1" parent="1" source="v_1773593690848473" target="v_1773593690909643">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593769106184" value="" style="edgeStyle=orthogonalEdgeStyle;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=1" edge="1" parent="1" source="v_1773593690909643" target="v_1773593690971786">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Legend (moved right by +300px to avoid sentinel edge path) -->
+        <mxCell id="v_1773593795684365" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;" vertex="1" parent="1">
+          <mxGeometry x="1250.0" y="1330.0" width="240.0" height="280.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593795743841" value="&lt;b style=&quot;font-size:13px&quot;&gt;LEGEND&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="1320.0" y="1110.0" width="100.0" height="25.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593795799218" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="1270.0" y="1150.0" width="20.0" height="20.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593795853454" value="User interaction" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1300.0" y="1150.0" width="150.0" height="20.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593795908507" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="1270.0" y="1185.0" width="20.0" height="20.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593795964512" value="Planner agent" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1300.0" y="1185.0" width="150.0" height="20.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593796020076" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="1270.0" y="1220.0" width="20.0" height="20.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593796076843" value="Checker agent" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1300.0" y="1220.0" width="150.0" height="20.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593796130960" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="1270.0" y="1255.0" width="20.0" height="20.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593796186887" value="ADR sentinel" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1300.0" y="1255.0" width="150.0" height="20.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593796245308" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="1270.0" y="1290.0" width="20.0" height="20.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593796306224" value="Artifact (read/write)" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1300.0" y="1290.0" width="150.0" height="20.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593796360808" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="1270.0" y="1325.0" width="20.0" height="20.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593796417485" value="Orchestrator internal" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1300.0" y="1325.0" width="150.0" height="20.0" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="cli-anything" agent="cli-anything-drawio/1.0.0" version="24.0.0">
+  <diagram id="diagram_1773593607035213" name="Page-1">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="1900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="v_1773593623755641" value="&lt;b style=&quot;font-size:20px&quot;&gt;orc:phase-research&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;font-size:13px&quot;&gt;Phase Implementation Research Flow&lt;/i&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="300.0" y="20.0" width="400.0" height="50.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593623818272" value="&lt;b&gt;Parse Arguments&lt;/b&gt;&lt;br&gt;slug + phase-num" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="350.0" y="100.0" width="300.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593623879940" value="&lt;b&gt;Load Project State&lt;/b&gt;&lt;br&gt;STATE.md, find phase_dir" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="350.0" y="190.0" width="300.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593623941599" value="Phase in&lt;br&gt;ROADMAP.md?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="400.0" y="290.0" width="200.0" height="100.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593624003996" value="&lt;b&gt;Error:&lt;/b&gt; Phase not found" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="680.0" y="310.0" width="200.0" height="50.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593624065903" value="RESEARCH.md&lt;br&gt;exists?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="400.0" y="430.0" width="220.0" height="100.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593624131729" value="&lt;b&gt;User Choice&lt;/b&gt;&lt;br&gt;1) Update  2) View  3) Skip" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="652.4" y="450.0" width="315.2" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593624196213" value="&lt;b&gt;Gather Context Paths&lt;/b&gt;&lt;br&gt;PROJECT · STATE · ROADMAP · CONTEXT" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="271.9" y="580.0" width="456.2" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593624258018" value="&lt;b&gt;Spawn orc-phase-researcher&lt;/b&gt;&lt;br&gt;Fresh 200k context&lt;br&gt;WebSearch + WebFetch" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="234.6" y="680.0" width="530.8" height="70.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593624320016" value="&lt;b&gt;RESEARCH.md&lt;/b&gt;&lt;br&gt;Standard Stack · Architecture Patterns&lt;br&gt;Dont Hand-Roll · Common Pitfalls&lt;br&gt;Code Examples" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=0.27;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="110.2" y="790.0" width="779.6" height="100.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593624382876" value="Agent&lt;br&gt;Return" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="400.0" y="940.0" width="200.0" height="100.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593624444961" value="&lt;b&gt;COMPLETE&lt;/b&gt;&lt;br&gt;Plan / Dig deeper / Review / Done" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="70.0" y="1100.0" width="340.1" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593624512827" value="&lt;b&gt;CHECKPOINT&lt;/b&gt;&lt;br&gt;Present findings, continue" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="430.1" y="1100.0" width="240.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593624578864" value="&lt;b&gt;BLOCKED&lt;/b&gt;&lt;br&gt;Show attempts + alternatives" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="690.1" y="1100.0" width="220.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593624642709" value="&lt;b&gt;Spawn Continuation&lt;/b&gt;&lt;br&gt;orc-phase-researcher" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="380.0" y="1210.0" width="240.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593650422787" value="" style="edgeStyle=none;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593623818272" target="v_1773593623879940">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593650489126" value="" style="edgeStyle=none;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593623879940" target="v_1773593623941599">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593650576413" value="Yes" style="edgeStyle=none;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593623941599" target="v_1773593624065903">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593650637782" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593623941599" target="v_1773593624003996">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593650696546" value="No" style="edgeStyle=none;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="v_1773593624065903" target="v_1773593624196213">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593650755272" value="Yes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="v_1773593624065903" target="v_1773593624131729">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593650814457" value="Update/Skip" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="v_1773593624131729" target="v_1773593624196213">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593650873441" value="" style="edgeStyle=none;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593624196213" target="v_1773593624258018">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593650930555" value="" style="edgeStyle=none;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593624258018" target="v_1773593624320016">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593650985999" value="" style="edgeStyle=none;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593624320016" target="v_1773593624382876">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593651044797" value="COMPLETE" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593624382876" target="v_1773593624444961">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593651106337" value="CHECKPOINT" style="edgeStyle=none;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593624382876" target="v_1773593624512827">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593651169411" value="BLOCKED" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593624382876" target="v_1773593624578864">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593651226037" value="" style="edgeStyle=none;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593624512827" target="v_1773593624642709">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

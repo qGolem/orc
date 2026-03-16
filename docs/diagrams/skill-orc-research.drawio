@@ -1,0 +1,156 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="cli-anything" agent="cli-anything-drawio/1.0.0" version="24.0.0">
+  <diagram id="diagram_1773593657045271" name="Page-1">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <!-- Title -->
+        <mxCell id="v_1773593668758493" value="&lt;b style=&quot;font-size:20px&quot;&gt;orc:orc-research&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;font-size:12px;color:#888&quot;&gt;Domain Research with Parallel Agents&lt;/i&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="370.0" y="15.0" width="460.0" height="50.0" as="geometry" />
+        </mxCell>
+        <!-- PROJECT.md document (unchanged position) -->
+        <mxCell id="v_1773593668820645" value="&lt;b&gt;PROJECT.md&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;font-size:11px&quot;&gt;Project name, description, goals&lt;/i&gt;" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=0.27;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="440.0" y="80.0" width="320.0" height="70.0" as="geometry" />
+        </mxCell>
+        <!-- NEW: Read PROJECT.md step -->
+        <mxCell id="v_fix_read_project" value="&lt;b&gt;Read PROJECT.md&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;font-size:10px&quot;&gt;Extract project context&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="460.0" y="175.0" width="280.0" height="45.0" as="geometry" />
+        </mxCell>
+        <!-- Diamond: relabeled + repositioned -->
+        <mxCell id="v_1773593668883522" value="&lt;b&gt;Research dir&lt;br&gt;exists?&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="475.0" y="270.0" width="250.0" height="100.0" as="geometry" />
+        </mxCell>
+        <!-- NEW: AskUserQuestion shape -->
+        <mxCell id="v_fix_ask_user" value="&lt;b&gt;AskUserQuestion&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;font-size:11px&quot;&gt;Refresh or Skip?&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="790.0" y="280.0" width="200.0" height="60.0" as="geometry" />
+        </mxCell>
+        <!-- Skip terminal: repositioned further right -->
+        <mxCell id="v_1773593668945115" value="&lt;b&gt;Skip&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="1050.0" y="290.0" width="100.0" height="40.0" as="geometry" />
+        </mxCell>
+        <!-- Spawn 4 Researchers: shifted down by 80 -->
+        <mxCell id="v_1773593669007920" value="&lt;b&gt;Spawn 4 Researchers&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;font-size:11px&quot;&gt;parallel, fresh context each&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="440.0" y="430.0" width="320.0" height="55.0" as="geometry" />
+        </mxCell>
+        <!-- 4 researcher agents: shifted down by 80 -->
+        <mxCell id="v_1773593674602872" value="&lt;b&gt;orc-project-&lt;br&gt;researcher&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;font-size:10px&quot;&gt;Stack&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="60.0" y="535.0" width="200.0" height="75.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593674663307" value="&lt;b&gt;orc-project-&lt;br&gt;researcher&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;font-size:10px&quot;&gt;Features&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="310.0" y="535.0" width="200.0" height="75.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593674722950" value="&lt;b&gt;orc-project-&lt;br&gt;researcher&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;font-size:10px&quot;&gt;Architecture&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="560.0" y="535.0" width="200.0" height="75.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593674784114" value="&lt;b&gt;orc-project-&lt;br&gt;researcher&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;font-size:10px&quot;&gt;Pitfalls&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="810.0" y="535.0" width="200.0" height="75.0" as="geometry" />
+        </mxCell>
+        <!-- 4 output documents: shifted down by 80 -->
+        <mxCell id="v_1773593678571728" value="&lt;b&gt;STACK.md&lt;/b&gt;" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=0.27;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="90.0" y="670.0" width="140.0" height="55.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593678634621" value="&lt;b&gt;FEATURES.md&lt;/b&gt;" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=0.27;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="340.0" y="670.0" width="140.0" height="55.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593678694827" value="&lt;b&gt;ARCHITECTURE.md&lt;/b&gt;" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=0.27;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="575.0" y="670.0" width="170.0" height="55.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593678758490" value="&lt;b&gt;PITFALLS.md&lt;/b&gt;" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=0.27;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="845.0" y="670.0" width="140.0" height="55.0" as="geometry" />
+        </mxCell>
+        <!-- Wait for all 4: shifted down by 80 -->
+        <mxCell id="v_1773593684132054" value="&lt;b&gt;Wait for all 4&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="440.0" y="790.0" width="320.0" height="40.0" as="geometry" />
+        </mxCell>
+        <!-- Synthesizer: shifted down by 80 -->
+        <mxCell id="v_1773593684193076" value="&lt;b&gt;orc-research-synthesizer&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;font-size:11px&quot;&gt;Reads all 4 research files&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="400.0" y="880.0" width="400.0" height="65.0" as="geometry" />
+        </mxCell>
+        <!-- SUMMARY.md: shifted down by 80 -->
+        <mxCell id="v_1773593684249718" value="&lt;b&gt;SUMMARY.md&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;font-size:11px&quot;&gt;Synthesized findings +&lt;br&gt;roadmap implications&lt;/i&gt;" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=0.27;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="430.0" y="1000.0" width="340.0" height="75.0" as="geometry" />
+        </mxCell>
+
+        <!-- ===== EDGES ===== -->
+
+        <!-- FIX: PROJECT.md -> Read PROJECT.md (no label) -->
+        <mxCell id="e_fix_proj_to_read" value="" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593668820645" target="v_fix_read_project">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- FIX: Read PROJECT.md -> Diamond (no label) -->
+        <mxCell id="e_fix_read_to_diamond" value="" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_fix_read_project" target="v_1773593668883522">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- FIX: Diamond -"Yes"-> AskUserQuestion -->
+        <mxCell id="e_fix_diamond_to_ask" value="Yes" style="edgeStyle=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593668883522" target="v_fix_ask_user">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- FIX: Diamond -"No"-> Spawn 4 Researchers -->
+        <mxCell id="e_fix_diamond_to_spawn" value="No" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593668883522" target="v_1773593669007920">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- FIX: AskUserQuestion -"Skip"-> Skip terminal -->
+        <mxCell id="e_fix_ask_to_skip" value="Skip" style="edgeStyle=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0" edge="1" parent="1" source="v_fix_ask_user" target="v_1773593668945115">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- FIX: AskUserQuestion -"Refresh"-> Spawn 4 Researchers (orthogonal, routed around) -->
+        <mxCell id="e_fix_ask_to_spawn" value="Refresh" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_fix_ask_user" target="v_1773593669007920">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="890" y="395" />
+              <mxPoint x="680" y="395" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Spawn -> 4 researchers (unchanged logic, same edge styles) -->
+        <mxCell id="e_1773593716154541" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593669007920" target="v_1773593674602872">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593716219718" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593669007920" target="v_1773593674663307">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593716279479" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593669007920" target="v_1773593674722950">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593716339359" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593669007920" target="v_1773593674784114">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Researchers -> documents (unchanged) -->
+        <mxCell id="e_1773593720910426" value="writes" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593674602872" target="v_1773593678571728">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593720970950" value="writes" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593674663307" target="v_1773593678634621">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593721029766" value="writes" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593674722950" target="v_1773593678694827">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593721086740" value="writes" style="edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593674784114" target="v_1773593678758490">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Documents -> Wait (unchanged) -->
+        <mxCell id="e_1773593726541192" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593678571728" target="v_1773593684132054">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593726601975" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593678634621" target="v_1773593684132054">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593726662245" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593678694827" target="v_1773593684132054">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593726720141" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593678758490" target="v_1773593684132054">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Wait -> Synthesizer -> SUMMARY.md (unchanged) -->
+        <mxCell id="e_1773593726778736" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593684132054" target="v_1773593684193076">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593726836828" value="writes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593684193076" target="v_1773593684249718">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

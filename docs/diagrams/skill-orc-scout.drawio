@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="cli-anything" agent="cli-anything-drawio/1.0.0" version="24.0.0">
+  <diagram id="diagram_1773593663994408" name="Page-1">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="900" pageHeight="2200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="v_1773593687242384" value="&lt;b style=&quot;font-size:20px&quot;&gt;orc-scout&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;font-size:13px&quot;&gt;Phase-scoped codebase reconnaissance&lt;/i&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;" vertex="1" parent="1">
+          <mxGeometry x="250.0" y="10.0" width="400.0" height="50.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593687302948" value="&lt;b&gt;Step 1: Parse Arguments&lt;/b&gt;&lt;br&gt;slug = first word&lt;br&gt;phase_num = second word" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="250.0" y="80.0" width="400.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593687361818" value="&lt;b&gt;Glob for PLAN.md&lt;/b&gt;&lt;br&gt;.claude/plans/{slug}/phases/0{N}-*/PLAN.md" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="250.0" y="170.0" width="400.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593687419576" value="&lt;b&gt;Step 2: Extract Target Files&lt;/b&gt;&lt;br&gt;files_modified + must_haves.artifacts&lt;br&gt;+ &amp;lt;files&amp;gt; sections  |  Deduplicate" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="71.0" y="270.0" width="757.9" height="70.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593687478052" value="&lt;b style=&quot;font-size:14px&quot;&gt;FOR EACH target file&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;dashed=1;opacity=30;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="100.0" y="380.0" width="700.0" height="530.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593687536165" value="&lt;b&gt;Existence + Size&lt;/b&gt;&lt;br&gt;Glob file path  |  wc -l {file}" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="250.0" y="420.0" width="400.0" height="55.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593687597987" value="&lt;b&gt;Grep Imports&lt;/b&gt;&lt;br&gt;import.*from in the file" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="250.0" y="510.0" width="400.0" height="55.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593687656349" value="&lt;b&gt;Grep Importers&lt;/b&gt;&lt;br&gt;import.*{filename} across src/" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="250.0" y="600.0" width="400.0" height="55.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593687712230" value="&lt;b&gt;Glob Related Tests&lt;/b&gt;&lt;br&gt;**/{basename}.test.* and .spec.*" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="250.0" y="690.0" width="400.0" height="55.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593687767361" value="&lt;b&gt;madge --depends&lt;/b&gt;&lt;br&gt;Dependency graph for file" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="250.0" y="780.0" width="400.0" height="55.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593687821200" value="&lt;b&gt;Step 4: tree -L 2&lt;/b&gt;&lt;br&gt;Each unique target directory&lt;br&gt;tree -L 2 -P &quot;*.ts&quot; {dir}" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="182.0" y="960.0" width="535.9" height="65.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593687873960" value="&lt;b&gt;Step 5: Discover Conventions&lt;/b&gt;&lt;br&gt;Naming | Errors | Testing | Imports&lt;br&gt;with file:line references" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="113.1" y="1060.0" width="673.7" height="65.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593687931578" value="phase &amp;gt; 1?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="370.0" y="1170.0" width="160.0" height="80.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593687990626" value="&lt;b style=&quot;font-size:13px&quot;&gt;Cross-Phase Context&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;dashed=1;opacity=30;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="100.0" y="1290.0" width="700.0" height="330.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593688048538" value="&lt;b&gt;Read PROGRESS-*.md&lt;/b&gt;&lt;br&gt;Prior phase progress (fallback: PROGRESS.md)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="250.0" y="1330.0" width="400.0" height="55.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593688110114" value="&lt;b&gt;Read SUMMARY-*.md&lt;/b&gt;&lt;br&gt;Prior phase summaries (fallback: SUMMARY.md)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="250.0" y="1420.0" width="400.0" height="55.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593688178117" value="&lt;b&gt;Read IMPL-VERIFICATION.md&lt;/b&gt;&lt;br&gt;Prior implementation verification" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="250.0" y="1510.0" width="400.0" height="55.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v_1773593688242222" value="&lt;b&gt;Step 7: Write SCOUT.md&lt;/b&gt;&lt;br&gt;.claude/plans/{slug}/phases/0{N}-{name}/SCOUT.md" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="182.0" y="1680.0" width="535.9" height="65.0" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593716363143" value="" style="edgeStyle=none;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593687302948" target="v_1773593687361818">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593716422501" value="" style="edgeStyle=none;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593687361818" target="v_1773593687419576">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593716480584" value="" style="edgeStyle=orthogonalEdgeStyle;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=1" edge="1" parent="1" source="v_1773593687419576" target="v_1773593687536165">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593716539294" value="" style="edgeStyle=orthogonalEdgeStyle;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=1" edge="1" parent="1" source="v_1773593687536165" target="v_1773593687597987">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593716602691" value="" style="edgeStyle=orthogonalEdgeStyle;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=1" edge="1" parent="1" source="v_1773593687597987" target="v_1773593687656349">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593716661187" value="" style="edgeStyle=orthogonalEdgeStyle;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=1" edge="1" parent="1" source="v_1773593687656349" target="v_1773593687712230">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593716721888" value="" style="edgeStyle=orthogonalEdgeStyle;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=1" edge="1" parent="1" source="v_1773593687712230" target="v_1773593687767361">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593716780080" value="" style="edgeStyle=orthogonalEdgeStyle;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=1" edge="1" parent="1" source="v_1773593687767361" target="v_1773593687821200">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593716837036" value="" style="edgeStyle=none;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593687821200" target="v_1773593687873960">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593716895587" value="" style="edgeStyle=none;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0" edge="1" parent="1" source="v_1773593687873960" target="v_1773593687931578">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593716953470" value="Yes" style="edgeStyle=orthogonalEdgeStyle;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=1" edge="1" parent="1" source="v_1773593687931578" target="v_1773593688048538">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593717012209" value="" style="edgeStyle=orthogonalEdgeStyle;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=1" edge="1" parent="1" source="v_1773593688048538" target="v_1773593688110114">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593717072653" value="" style="edgeStyle=orthogonalEdgeStyle;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=1" edge="1" parent="1" source="v_1773593688110114" target="v_1773593688178117">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593717133033" value="" style="edgeStyle=orthogonalEdgeStyle;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=1" edge="1" parent="1" source="v_1773593688178117" target="v_1773593688242222">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1773593717196168" value="No (phase 1)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;dashed=1;" edge="1" parent="1" source="v_1773593687931578" target="v_1773593688242222">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
